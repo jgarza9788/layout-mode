@@ -7,7 +7,7 @@ license = "MIT"
 icon = "layout-columns"
 description = "Shows the focused Umbriel workspace's layout (scrolling, master, floating). Click to cycle."
 dependencies = ["umbriel"]
-tags = ["umbriel", "bar"]
+tags = ["umbriel", "bar", "indicator"]
 
 [[widget]]
 id = "widget"
