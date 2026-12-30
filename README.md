@@ -34,6 +34,23 @@ tool.
 | Floating (`stacking`) | `squares` | Yes |
 | Dwindle | `layout-grid` | No, shown only while it is active |
 
+### Install
+
+Add my plugin source once, then enable the plugin. Noctalia keeps it up to date.
+
+```sh
+noctalia msg plugins source add jgarza git https://github.com/jgarza9788/noctalia-plugins
+noctalia msg plugins enable jgarza/layout-mode
+```
+
+To work on the code instead, clone it into a folder for local plugins and add that folder as a source:
+
+```sh
+git clone https://github.com/jgarza9788/layout-mode ~/.local/share/noctalia-plugins/layout-mode
+noctalia msg plugins source add local path ~/.local/share/noctalia-plugins
+noctalia msg plugins enable jgarza/layout-mode
+```
+
 ### Screenshots
 
 Shown on a vertical bar, with Scrolling as the active layout.
